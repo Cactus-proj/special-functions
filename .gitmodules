@@ -1,0 +1,3 @@
+[submodule "sys/faddeeva-sys/openspecfun"]
+	path = sys/faddeeva-sys/openspecfun
+	url = https://github.com/JuliaMath/openspecfun.git
