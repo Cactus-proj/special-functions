@@ -12,6 +12,7 @@ keywords = ["math", "complex", "error-function", "faddeeva"]
 categories = ["mathematics", "science", "external-ffi-bindings"]
 include = [
     "src/**/*",
+    "tests/**/*",
     "build.rs",
     "Cargo.toml",
     "openspecfun/Faddeeva/Faddeeva.c",
