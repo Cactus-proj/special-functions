@@ -1,4 +1,5 @@
 use std::ffi::c_double;
+
 use num_complex::Complex;
 
 unsafe extern "C" {
@@ -38,5 +39,4 @@ mod tests {
             assert!(res.abs() < 1e-10);
         }
     }
-
 }
