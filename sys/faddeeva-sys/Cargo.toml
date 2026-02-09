@@ -5,9 +5,20 @@ version = "0.1.0"
 edition = "2021"
 
 description = "A rust binding for The Faddeeva Package"
+repository = "https://github.com/Cactus-proj/special-functions"
 license = "MIT"
 keywords = ["math", "complex", "error-function", "faddeeva"]
 categories = ["mathematics", "science", "external-ffi-bindings"]
+include = [
+    "src/**/*",
+    "build.rs",
+    "Cargo.toml",
+    "openspecfun/Faddeeva/Faddeeva.c",
+    "openspecfun/Faddeeva/Faddeeva.cc",
+    "openspecfun/Faddeeva/Faddeeva.h",
+    "openspecfun/LICENSE.md",
+    "openspecfun/README.md",
+]
 
 [dependencies]
 num-complex = "0.4"
