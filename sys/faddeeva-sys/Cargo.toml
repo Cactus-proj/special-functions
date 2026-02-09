@@ -5,6 +5,7 @@ version = "0.1.0"
 edition = "2021"
 
 description = "A rust binding for The Faddeeva Package"
+readme = "README.md"
 repository = "https://github.com/Cactus-proj/special-functions"
 license = "MIT"
 keywords = ["math", "complex", "error-function", "faddeeva"]
