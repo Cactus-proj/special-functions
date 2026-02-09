@@ -1,6 +1,6 @@
-# error-fun
+# special-functions
 
-Error functions in rust.
+Special functions in rust.
 
 ## License
 
